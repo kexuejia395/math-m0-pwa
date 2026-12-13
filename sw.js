@@ -1,6 +1,6 @@
 'use strict';
 // 由本机夹具为每次试验设置固定版本。故障候选仅用于测试源。
-const release = 'bad';
+const release = 'B';
 const name = 'math-m0-' + release;
 const url = path => new URL(path,self.registration.scope).href;
 const paths = ['index.html','style.css','cube.js','app.js','app.webmanifest',

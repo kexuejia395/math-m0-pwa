@@ -9,6 +9,7 @@ const assets = new Set(paths.map(url));
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
+    if (await caches.has(name)) throw Error('M0: tested rejection for an existing B cache');
     const cache = await caches.open(name);
     const requests = paths.map(path=>new Request(url(path),{cache:'reload'}));
     if (release === 'bad') requests.push(new Request(url('intentionally-missing.bin')));

@@ -1,6 +1,6 @@
 'use strict';
 // 由本机夹具为每次试验设置固定版本。故障候选仅用于测试源。
-const release = 'B';
+const release = 'C';
 const name = 'math-m0-' + release;
 const url = path => new URL(path,self.registration.scope).href;
 const paths = ['index.html','style.css','cube.js','app.js','app.webmanifest',
@@ -9,7 +9,6 @@ const assets = new Set(paths.map(url));
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
-    if (await caches.has(name)) throw Error('M0: tested rejection for an existing B cache');
     const cache = await caches.open(name);
     const requests = paths.map(path=>new Request(url(path),{cache:'reload'}));
     if (release === 'bad') requests.push(new Request(url('intentionally-missing.bin')));

@@ -1,56 +1,21 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f2f6f9">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>数学工具箱 · 设备测试</title>
-<link rel="manifest" href="app.webmanifest">
-<link rel="apple-touch-icon" href="icon-180.png">
-<link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="style.css">
-<script defer src="cube.js"></script>
-<script defer src="app.js"></script>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f4">
+  <meta name="description" content="高中数学知识、绘图与个人资料，随手可用。">
+  <meta name="apple-mobile-web-app-title" content="数学百宝箱">
+  <link rel="manifest" href="./app.webmanifest">
+  <link rel="icon" href="./icons/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-180.png">
+  <title>数学百宝箱</title>
+  <script type="module" crossorigin src="./assets/index-CxBzblU0.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-b-K06-da.css">
 </head>
-<body data-release="C">
-<header><div class="brand"><img src="icon-192.png" width="42" height="42" alt="">高中数学随身工具箱</div><span class="badge">M0 · 版本 <b id="version">C</b></span></header>
-<main>
-<div class="title"><h1>设备兼容性测试</h1><button id="install">添加到桌面</button></div>
-<p id="guide" hidden>iPhone 在 Safari 中选择“共享 → 添加到主屏幕”。华为或 Android 请在浏览器菜单中找“添加至桌面”或“安装应用”。添加后从图标再次打开。</p>
-<noscript>需要允许此页面运行 JavaScript。</noscript>
-<div class="grid">
-<section class="plot">
-<div class="top"><h2>图形显示</h2><div class="switch"><button id="flat" aria-pressed="true">二维圆</button><button id="space" aria-pressed="false">正方体</button></div></div>
-<div class="board">
-<svg id="circle" viewBox="-5 -5 10 10" role="img" aria-label="圆心在原点、半径为 3 的圆">
-<defs>
-<pattern id="sq" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M0 1V0H1" fill="none" stroke="#476379" stroke-width=".022"/></pattern>
-</defs>
-<rect x="-5" y="-5" width="10" height="10" fill="url(#sq)"/>
-<path d="M-4.5 0H4.5l-.21 -.1m.21 .1l-.21 .1M0 4.5V-4.5l-.1 .21m.1 -.21l.1 .21" fill="none" stroke="#90aebe" stroke-width=".032"/>
-<circle r="3" fill="#36cfba" fill-opacity=".11" stroke="#50e3c9" stroke-width=".066"/>
-<path d="M0 0H3" stroke="#ffd999" stroke-width=".055"/>
-<circle r=".1" fill="#fff"/><circle cx="3" r=".11" fill="#ffd999"/>
-<g fill="#d7e8f0" font-family="Georgia,serif" font-style="italic" font-size=".46">
-<text x="4.17" y="-.27">x</text><text x=".22" y="-4.05">y</text><text x="-.56" y=".54">O</text>
-<text x="1.06" y="-.27" fill="#ffd999">r = 3</text><text x="3.17" y=".55" font-style="normal">3</text></g></svg>
-<canvas id="cube" width="720" height="720" tabindex="0" aria-label="正方体，可用手指拖动或方向键旋转" hidden></canvas>
-</div>
-<div class="caption"><strong id="figure">x² + y² = 9</strong><span id="engine">SVG · 等比例</span></div>
-</section>
-<div class="checks">
-<section><div class="top"><h2>离线与更新</h2><span class="chip" id="mode">浏览器</span></div>
-<p id="offline" role="status">正在准备离线资源…</p>
-<div class="line"><button id="check" disabled>检查更新</button><small id="update" role="status">等待注册</small></div></section>
-<section><h2>本机存储</h2>
-<p id="record" role="status">固定样本 M0-03 · 圆半径 3</p>
-<div class="line"><button id="save">保存样本</button><button id="read" class="minor">读取样本</button></div></section>
-<section><h2>系统听写</h2>
-<p>请点键盘麦克风，只说“画一个半径为三的圆”。系统听写可能联网处理语音。</p>
-<div class="line"><input id="speech" aria-label="仅供测试的听写文本" placeholder="仅显示转写，不保存" maxlength="48" autocomplete="off" spellcheck="false"><button id="focus">打开键盘</button></div>
-</section>
-</div></div>
-<footer>仅使用合成样本，请勿输入个人信息。静态托管平台可能记录访问 IP 和时间。探针不录音、不上传输入内容。</footer>
-</main></body></html>
+<body>
+  <div id="app"></div>
+</body>
+</html>
